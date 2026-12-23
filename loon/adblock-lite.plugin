@@ -1,0 +1,16 @@
+#!name = AdBlock Lite (Zero False-Positive)
+#!desc = Lightweight ad & analytics tracker blocking for iOS / iPadOS / tvOS Loon.
+#!author = rulekingx
+#!homepage = https://github.com/rulekingx/ios-proxy-rules
+#!tag = AdBlock
+#!date = 2026-12-23
+
+[Rule]
+DOMAIN-SUFFIX,doubleclick.net,REJECT
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+DOMAIN-SUFFIX,googleadservices.com,REJECT
+DOMAIN-SUFFIX,adservice.google.com,REJECT
+DOMAIN-SUFFIX,app-measurement.com,REJECT
+DOMAIN-SUFFIX,scorecardresearch.com,REJECT
+DOMAIN-SUFFIX,ads.pubmatic.com,REJECT
+DOMAIN-SUFFIX,adnxs.com,REJECT
