@@ -1,0 +1,29 @@
+# Clash iOS / Clash Mi / Apple TV 4K Streaming & AI Override
+# Updated: 2026-12-23
+# Compatible with Clash iOS v1.0.19, Clash Mi v1.0.34, tvOS 17+
+
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  fallback:
+    - https://cloudflare-dns.com/dns-query
+    - https://dns.google/dns-query
+
+rules:
+  - DOMAIN-SUFFIX,openai.com,AI-Tools
+  - DOMAIN-SUFFIX,chatgpt.com,AI-Tools
+  - DOMAIN-SUFFIX,claude.ai,AI-Tools
+  - DOMAIN-SUFFIX,gemini.google.com,AI-Tools
+  - DOMAIN-SUFFIX,netflix.com,Streaming
+  - DOMAIN-SUFFIX,nflxvideo.net,Streaming
+  - DOMAIN-SUFFIX,disneyplus.com,Streaming
+  - DOMAIN-SUFFIX,youtube.com,Streaming
+  - DOMAIN-SUFFIX,googlevideo.com,Streaming
+  - DOMAIN-SUFFIX,icloud.com,DIRECT
+  - GEOSITE,cn,DIRECT
+  - GEOIP,cn,DIRECT,no-resolve
+  - MATCH,Proxy
